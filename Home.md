@@ -1,21 +1,20 @@
-* check git commit history: git log
-* check branch: git branch
-* go to branch changweih: git branch changweih
-* revert commit: 
+check git commit history: git log
 
-git revert (commit id checked by "git log")
+check branch: git branch
 
-git commit -m "revert commit"
+go to branch changweih: git branch changweih
 
-git push origin changweih (push to the changweih branch)
+revert commit: 
 
-* keep update of certain files in last commit after reverting
+* git revert (commit id checked by "git log")
+* git commit -m "revert commit"
+* git push origin changweih (push to the changweih branch)
 
-git checkout (commitid) (filepath)
+keep update of certain files in last commit after reverting
 
-git commit -m "comment"
-
-git push origin changweih
+* git checkout (commitid) (filepath)
+* git commit -m "comment"
+* git push origin changweih
 
 
 
