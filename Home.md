@@ -2,7 +2,7 @@ check git commit history: git log
 
 check branch: git branch
 
-go to branch changweih: git branch changweih
+go to branch changweih: git checkout changweih
 
 revert commit: 
 
